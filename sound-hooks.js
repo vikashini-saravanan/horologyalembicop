@@ -1,0 +1,1 @@
+window.HorologySound={enabled:false,play(event){if(!this.enabled)return;window.dispatchEvent(new CustomEvent('horology-sound',{detail:{event}}))}};
