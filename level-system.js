@@ -1,0 +1,1 @@
+window.LevelSystem={next(level){return level+1},target(level){return 60+level*8},title(level){return ['Apprentice','Clockmaker','Alchemist','Master'][Math.min(level-1,3)]}};
