@@ -1,0 +1,1 @@
+window.HorologyAchievements={firstCooling:temp=>temp<25,steadyHands:purity=>purity>=30,elixirMaster:(level,score)=>level>=4&&score>=300};
