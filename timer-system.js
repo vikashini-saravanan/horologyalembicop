@@ -1,0 +1,1 @@
+window.TimerSystem={tick(seconds){return Math.max(0,seconds-1)},bonus(seconds,amount=20){return seconds+amount},expired(seconds){return seconds<=0}};
