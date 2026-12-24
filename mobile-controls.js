@@ -1,0 +1,1 @@
+window.HorologyMobile={isSmall(){return matchMedia('(max-width:720px)').matches},buttonMinHeight:44,buttonMinWidth:90};
