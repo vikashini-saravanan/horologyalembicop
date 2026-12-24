@@ -1,0 +1,1 @@
+window.TemperatureSystem={cool(value,amount=8){return Math.max(10,value-amount)},overheated(value,limit=65){return value>=limit},tooCold(value,limit=18){return value<limit},classify(value){return value>=40?'hot':value<18?'cold':'balanced'}};
