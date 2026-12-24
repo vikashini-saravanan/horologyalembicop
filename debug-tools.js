@@ -1,0 +1,1 @@
+window.HorologyDebug={inspect(state){return {level:state.level,temp:state.temp,purity:state.purity,angle:state.angle,time:state.time}},valid(state){return state.temp>=0&&state.purity>=0&&state.time>=0}};
