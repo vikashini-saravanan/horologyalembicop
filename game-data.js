@@ -1,0 +1,1 @@
+window.HorologyData={startingTemp:25,startingTime:90,overheatTemp:65,coldLimit:18,idealLow:22,idealHigh:40,basePurityTarget:60,levelTargetStep:8,levelTimeBonus:20,mirrorStep:45};
