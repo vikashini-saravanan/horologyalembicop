@@ -1,0 +1,1 @@
+window.FlaskVisuals={fill(purity,max=100){return Math.max(0,Math.min(max,purity))},color(temp){return temp>40?'#f28b62':temp<18?'#8dbdff':'#8de0d2'}};
