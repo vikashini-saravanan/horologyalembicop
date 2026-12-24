@@ -1,0 +1,1 @@
+window.HorologyChallenges=[{name:'Warm Start',time:90,target:68},{name:'Precision Condenser',time:75,target:76},{name:'Pocketwatch Master',time:60,target:84}];
