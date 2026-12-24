@@ -1,0 +1,1 @@
+window.ScoreSystem={switchReward:5,coolingReward:3,levelReward:100,add(current,reward){return current+reward}};
