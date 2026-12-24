@@ -1,0 +1,1 @@
+window.HorologyStats={runs:0,bestScore:0,record(score){this.runs++;this.bestScore=Math.max(this.bestScore,score)},summary(){return {runs:this.runs,bestScore:this.bestScore}}};
