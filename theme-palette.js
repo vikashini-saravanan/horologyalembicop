@@ -1,0 +1,1 @@
+window.HorologyTheme={background:'#101827',panel:'#182538',gold:'#f5c76b',vapor:'#8de0d2',text:'#eaf2ff',warning:'#f28b62'};
