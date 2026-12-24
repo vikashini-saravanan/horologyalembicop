@@ -1,0 +1,1 @@
+window.HorologySave={snapshot(state){return JSON.stringify(state)},restore(raw){try{return JSON.parse(raw)}catch{return null}},key:'horology-alembic-run'};
