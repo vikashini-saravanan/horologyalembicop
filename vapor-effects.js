@@ -1,0 +1,1 @@
+window.VaporEffects={radius(frame){return 15+(frame%9)},opacity(frame){return .55+(frame%5)*.09},pulse(frame){return Math.sin(frame/7)}};
