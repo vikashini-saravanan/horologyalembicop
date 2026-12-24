@@ -1,0 +1,1 @@
+window.HorologyAccessibility={announce(message){const node=document.getElementById('message');if(node){node.setAttribute('role','status');node.setAttribute('aria-live','polite');node.textContent=message}}};
