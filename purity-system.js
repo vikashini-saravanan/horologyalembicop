@@ -1,0 +1,1 @@
+window.PuritySystem={gain(temp,angle){if(temp>=40||temp<18)return 0.2;return Math.max(.2,1.2-Math.abs(45-angle%90)/60)},target(level){return 60+level*8},complete(value,level){return value>=this.target(level)}};
