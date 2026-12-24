@@ -1,0 +1,1 @@
+window.MirrorSystem={rotate(angle,step=45){return (angle+step)%360},alignment(angle){return angle%90===0?'aligned':'offset'},normalize(angle){return ((angle%360)+360)%360}};
