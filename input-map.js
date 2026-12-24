@@ -1,0 +1,1 @@
+window.HorologyInput={keys:{Space:'pause',KeyR:'restart',KeyS:'switch',KeyC:'cool'},action(code){return this.keys[code]||null}};
