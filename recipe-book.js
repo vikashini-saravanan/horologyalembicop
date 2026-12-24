@@ -1,0 +1,1 @@
+window.HorologyRecipes=[{name:'Starter Elixir',purity:68,temp:'22–40°C'},{name:'Clockwork Elixir',purity:76,temp:'24–38°C'},{name:'Master Elixir',purity:84,temp:'26–36°C'}];
