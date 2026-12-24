@@ -1,0 +1,1 @@
+window.MirrorVisuals={radians(degrees){return degrees*Math.PI/180},label(degrees){return `Mirror ${degrees}°`},nextLabel(degrees){return `Rotate to ${(degrees+45)%360}°`}};
