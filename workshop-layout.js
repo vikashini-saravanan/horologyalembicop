@@ -1,0 +1,1 @@
+window.WorkshopLayout={vapor:{x:75,y:155},pipe:{x1:205,y:185,x2:435,y2:185},flask:{x:285,y:260,w:70,h:100},mirror:{x:320,y:145,length:130}};
